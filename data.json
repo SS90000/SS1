@@ -668,9 +668,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     },
     {
      "country": "CN",
@@ -761,7 +761,7 @@
      "decision": null,
      "expected": null,
      "opinion": null,
-     "type": "Application under evaluation · type C (new indication for a medicine already registered in Australia)",
+     "type": "Application under evaluation · type C (new indication for a medicine already registered in Australia) · no longer on TGA's under-evaluation list on 3 Nov 2026; outcome not yet published",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
      "sourceName": "TGA: Prescription medicines under evaluation (2026; last updated 21 Sep 2026)",
@@ -880,9 +880,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     },
     {
      "regulator": "EMA / European Commission",
@@ -1064,9 +1064,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     },
     {
      "country": "IL",
@@ -1339,7 +1339,8 @@
    "id": "bepirovirsen",
    "inn": "bepirovirsen",
    "brands": [
-    "Hibsago"
+    "Hibsago",
+    "贝普若韦生钠注射液"
    ],
    "sponsors": [
     "GlaxoSmithKline Inc"
@@ -1370,9 +1371,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     },
     {
      "regulator": "Taiwan FDA",
@@ -1416,6 +1417,21 @@
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-completed.html",
      "sourceName": "Health Canada: New drug submissions completed (as of 31 Oct 2026)",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
+    },
+    {
+     "country": "CN",
+     "regulator": "NMPA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11-26",
+     "opinion": null,
+     "expected": null,
+     "type": "Innovative drug approval (创新药) · international name matched by Salish Seven (GSK's bepirovirsen) · the Chinese name on NMPA's list is authoritative",
+     "indication": null,
+     "source": "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/index.html",
+     "sourceName": "NMPA 创新药品名录: 国家药监局批准贝普若韦生钠注射液上市",
      "confidence": "regulator",
      "checked": "2026-12-01"
     }
@@ -2344,6 +2360,31 @@
    ]
   },
   {
+   "id": "contezolid-acefosamil",
+   "inn": "contezolid acefosamil",
+   "brands": [
+    "注射用乙磷康替唑胺钠"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "CN",
+     "regulator": "NMPA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11-26",
+     "opinion": null,
+     "expected": null,
+     "type": "Innovative drug approval (创新药) · international name matched by Salish Seven (MicuRx) · the Chinese name on NMPA's list is authoritative",
+     "indication": null,
+     "source": "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/index.html",
+     "sourceName": "NMPA 创新药品名录: 国家药监局批准注射用乙磷康替唑胺钠上市",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
    "id": "copper-histidinate",
    "inn": "copper histidinate",
    "brands": [
@@ -2401,9 +2442,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -2968,9 +3009,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -3458,9 +3499,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -3863,9 +3904,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -4422,9 +4463,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     },
     {
      "country": "US",
@@ -4517,9 +4558,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -4840,9 +4881,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -5082,9 +5123,34 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "imipenem-cilastatin-and-funobactam",
+   "inn": "imipenem, cilastatin and funobactam",
+   "brands": [
+    "注射用亚胺西福"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "CN",
+     "regulator": "NMPA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11-12",
+     "opinion": null,
+     "expected": null,
+     "type": "Innovative drug approval (创新药) · international names matched by Salish Seven from Evopoint's announcement (funobactam is a new inhibitor) · the Chinese name on NMPA's list is authoritative",
+     "indication": null,
+     "source": "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/index.html",
+     "sourceName": "NMPA 创新药品名录: 国家药监局批准注射用亚胺西福上市",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -5409,9 +5475,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -6171,6 +6237,29 @@
    ]
   },
   {
+   "id": "levodropropizine",
+   "inn": "levodropropizine",
+   "brands": [],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "AU",
+     "regulator": "TGA",
+     "status": "Under review",
+     "submitted": "2026-08",
+     "decision": null,
+     "opinion": null,
+     "expected": null,
+     "type": "Application under evaluation · type A (new medicine) · month the application was accepted",
+     "indication": null,
+     "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
    "id": "levosimendan",
    "inn": "levosimendan",
    "brands": [
@@ -6240,7 +6329,8 @@
    "id": "linerixibat",
    "inn": "linerixibat",
    "brands": [
-    "Lynavoy"
+    "Lynavoy",
+    "利奈昔巴特片"
    ],
    "sponsors": [
     "GlaxoSmithKline Trading Services Ltd",
@@ -6307,6 +6397,21 @@
      "opinion": null,
      "indication": null,
      "checked": "2026-10-30"
+    },
+    {
+     "country": "CN",
+     "regulator": "NMPA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11-26",
+     "opinion": null,
+     "expected": null,
+     "type": "Innovative drug approval (创新药) · international name matched by Salish Seven (GSK's linerixibat; FDA/EU-approved product) · the Chinese name on NMPA's list is authoritative",
+     "indication": null,
+     "source": "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/index.html",
+     "sourceName": "NMPA 创新药品名录: 国家药监局批准利奈昔巴特片上市",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -6623,9 +6728,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -6756,9 +6861,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -7128,9 +7233,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -7467,9 +7572,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     },
     {
      "country": "IL",
@@ -7810,7 +7915,8 @@
    "id": "orforglipron",
    "inn": "orforglipron",
    "brands": [
-    "Foundayo"
+    "Foundayo",
+    "奥氟格列隆钙片"
    ],
    "sponsors": [
     "Eli Lilly Canada Inc",
@@ -7921,6 +8027,21 @@
      "sourceName": "Israel Ministry of Health: new drugs registered in the Israeli Drug Registry – November 2026",
      "confidence": "regulator",
      "checked": "2026-12-01"
+    },
+    {
+     "country": "CN",
+     "regulator": "NMPA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11-12",
+     "opinion": null,
+     "expected": null,
+     "type": "Innovative drug approval (创新药) · international name matched by Salish Seven (Lilly's orforglipron) · the Chinese name on NMPA's list is authoritative",
+     "indication": null,
+     "source": "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/index.html",
+     "sourceName": "NMPA 创新药品名录: 国家药监局批准奥氟格列隆钙片上市",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -7975,9 +8096,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     },
     {
      "country": "CN",
@@ -9822,7 +9943,7 @@
      "decision": null,
      "expected": null,
      "opinion": null,
-     "type": "Application under evaluation · type A (new medicine) or B (new combination)",
+     "type": "Application under evaluation · type A (new medicine) or B (new combination) · no longer on TGA's under-evaluation list on 3 Nov 2026; outcome not yet published",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
      "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
@@ -10456,6 +10577,31 @@
    ]
   },
   {
+   "id": "sovleplenib",
+   "inn": "sovleplenib",
+   "brands": [
+    "醋酸索乐匹尼布片"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "CN",
+     "regulator": "NMPA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11-23",
+     "opinion": null,
+     "expected": null,
+     "type": "Innovative drug approval (创新药) · international name matched by Salish Seven from HUTCHMED's announcements · the Chinese name on NMPA's list is authoritative",
+     "indication": null,
+     "source": "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/index.html",
+     "sourceName": "NMPA 创新药品名录: 国家药监局批准醋酸索乐匹尼布片上市",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
    "id": "sparsentan",
    "inn": "sparsentan",
    "brands": [
@@ -10474,9 +10620,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -10715,9 +10861,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -11165,9 +11311,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -11205,9 +11351,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -11384,6 +11530,31 @@
      "submitted": null,
      "expected": null,
      "checked": "2026-10-30"
+    }
+   ]
+  },
+  {
+   "id": "trosovavilp-alfa",
+   "inn": "trosovavilp alfa",
+   "brands": [
+    "Vimkunya"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "AU",
+     "regulator": "TGA",
+     "status": "Under review",
+     "submitted": "2026-08",
+     "decision": null,
+     "opinion": null,
+     "expected": null,
+     "type": "Application under evaluation · type A (new medicine) · month the application was accepted",
+     "indication": null,
+     "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -11821,9 +11992,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -11977,9 +12148,9 @@
      "type": "Application under evaluation · type A (new medicine) or B (new combination)",
      "indication": null,
      "source": "https://www.tga.gov.au/resources/prescription-medicines-under-evaluation",
-     "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
+     "sourceName": "TGA: Prescription medicines under evaluation (updated 3 Nov 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     },
     {
      "country": "IL",
@@ -12401,6 +12572,56 @@
    ]
   },
   {
+   "id": "cn-e0a3429d",
+   "inn": "氘玛巴洛沙韦",
+   "brands": [
+    "氘玛巴洛沙韦片"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "CN",
+     "regulator": "NMPA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11-26",
+     "opinion": null,
+     "expected": null,
+     "type": "Innovative drug approval (创新药) · no international (INN) name published yet; deuterated baloxavir-type influenza drug · the Chinese name on NMPA's list is authoritative",
+     "indication": null,
+     "source": "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/index.html",
+     "sourceName": "NMPA 创新药品名录: 国家药监局批准氘玛巴洛沙韦片上市",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "cn-82587b9c",
+   "inn": "泊基奥仑赛",
+   "brands": [
+    "泊基奥仑赛注射液"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "CN",
+     "regulator": "NMPA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11-06",
+     "opinion": null,
+     "expected": null,
+     "type": "Innovative drug approval (创新药) · no international (INN) name published yet; CD19 CAR-T from Immunochina · the Chinese name on NMPA's list is authoritative",
+     "indication": null,
+     "source": "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/index.html",
+     "sourceName": "NMPA 创新药品名录: 国家药监局批准泊基奥仑赛注射液上市",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
    "id": "cn-c5723222",
    "inn": "法赞雷生",
    "brands": [
@@ -12778,6 +12999,32 @@
    ]
   },
   {
+   "id": "cn-aaa1abd8",
+   "inn": "芮弗西拜单抗",
+   "brands": [
+    "SHR-1918",
+    "芮弗西拜单抗注射液"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "CN",
+     "regulator": "NMPA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11-12",
+     "opinion": null,
+     "expected": null,
+     "type": "Innovative drug approval (创新药) · no international (INN) name published yet; Hengrui development code SHR-1918 (anti-ANGPTL3 antibody) · the Chinese name on NMPA's list is authoritative",
+     "indication": null,
+     "source": "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/index.html",
+     "sourceName": "NMPA 创新药品名录: 国家药监局批准芮弗西拜单抗注射液上市",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
    "id": "cn-d2b40de5",
    "inn": "芮特韦拜单抗",
    "brands": [
@@ -12963,7 +13210,7 @@
   "SG": "2026 new drug approvals (NDA-1 and NDA-2). HSA does not list indications.",
   "UK": "2026 MHRA licences (fortnightly PDF lists) for drugs tracked elsewhere in this register, plus selected new active substances. MHRA's lists don't flag new substances, so this isn't a complete list of UK new medicines.",
   "AU": "2026 registrations of new chemical/biological entities and new combinations (to 25 Sep 2026), and applications under evaluation accepted in 2026 (to 21 Sep 2026), with the month accepted. From TGA lists saved by Salish Seven; new-indication applications are shown only for drugs tracked elsewhere.",
-  "CN": "2026 approvals in NMPA's innovative drug list (创新药品名录), to 26 Oct 2026, from pages saved by Salish Seven; traditional Chinese medicines are excluded. Translation caveat: NMPA publishes Chinese names only. International (INN) names were matched by Salish Seven using company announcements, news and drug databases; where no international name has been published, the drug is shown with its Chinese name and, if known, its development code. The Chinese name on NMPA's list is authoritative.",
+  "CN": "2026 approvals in NMPA's innovative drug list (创新药品名录), to 26 Nov 2026, from pages saved by Salish Seven; traditional Chinese medicines are excluded. Translation caveat: NMPA publishes Chinese names only. International (INN) names were matched by Salish Seven using company announcements, news and drug databases; where no international name has been published, the drug is shown with its Chinese name and, if known, its development code. The Chinese name on NMPA's list is authoritative.",
   "KR": "Every prescription product approved in 2026 that MFDS flags as a new drug (신약), from MFDS's public drug database (to 1 Dec 2026). One entry per active ingredient, using the earliest approval.",
   "TW": "2026 Taiwan FDA drug licences (open data) for drugs tracked elsewhere, plus selected new active substances. Licence dates; not a complete list of Taiwan new medicines.",
   "BR": "2026 ANVISA registrations (open data) for drugs tracked elsewhere, plus selected new active substances. Dates are when the registration process was completed; not a complete list of Brazil new medicines.",
