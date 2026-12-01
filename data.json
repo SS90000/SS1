@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-30",
+ "updated": "2026-12-01",
  "countries": {
   "US": "United States · FDA",
   "EU": "European Union · EMA",
@@ -154,24 +154,27 @@
   {
    "id": "adrabetadex",
    "inn": "adrabetadex",
-   "brands": [],
+   "brands": [
+    "Lembaz"
+   ],
    "sponsors": [
     "Beren Therapeutics"
    ],
    "records": [
     {
      "country": "US",
-     "regulator": "FDA",
-     "status": "Under review",
+     "regulator": "FDA (CDER)",
+     "status": "Approved",
      "submitted": null,
-     "decision": null,
-     "expected": "2026-11-17",
-     "type": "NDA · PDUFA target date",
-     "indication": "Infantile-onset Niemann-Pick disease type C",
-     "source": "https://www.timesargus.com/news/business/beren-therapeutics-announces-fda-extension-of-review-period-for-new-drug-application-nda-for-adrabetadex/article_8a754ce1-7536-5b02-9861-3e459294dc1b.html",
-     "sourceName": "Beren Therapeutics press release, 28 May 2026",
-     "confidence": "company",
-     "checked": "2026-10-29"
+     "decision": "2026-11-17",
+     "opinion": null,
+     "expected": null,
+     "type": "Novel drug (CDER new molecular entity / new therapeutic biologic)",
+     "indication": "Niemann-Pick disease type C",
+     "source": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+     "sourceName": "FDA Novel Drug Approvals 2026",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -218,7 +221,7 @@
      "submitted": null,
      "decision": null,
      "expected": "2026-11-14",
-     "type": "NDA · PDUFA target date",
+     "type": "NDA · PDUFA target date · target date passed; not on FDA's novel approvals list as of 1 Dec 2026 (outcome not published)",
      "indication": "Obstructive hypertrophic cardiomyopathy",
      "source": "https://www.assyro.com/tools/pdufa-calendar/2026/november",
      "sourceName": "Third-party PDUFA calendar (Assyro)",
@@ -385,6 +388,31 @@
    ]
   },
   {
+   "id": "anakinra",
+   "inn": "anakinra",
+   "brands": [
+    "Kineret"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-06-19",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
    "id": "anbalcabtagene-autoleucel",
    "inn": "anbalcabtagene autoleucel",
    "brands": [
@@ -498,6 +526,31 @@
      "decision": null,
      "expected": null,
      "opinion": null
+    }
+   ]
+  },
+  {
+   "id": "anselamimab",
+   "inn": "anselamimab",
+   "brands": [
+    "Amlypave"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-09-16",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -633,6 +686,21 @@
      "sourceName": "NMPA 创新药品名录: 国家药监局批准阿舒克森片上市",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "country": "US",
+     "regulator": "FDA (CDER)",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11-09",
+     "opinion": null,
+     "expected": null,
+     "type": "Novel drug (CDER new molecular entity / new therapeutic biologic)",
+     "indication": "Reducing stroke risk after recent non-cardioembolic ischaemic stroke or high-risk TIA",
+     "source": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+     "sourceName": "FDA Novel Drug Approvals 2026",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -771,6 +839,21 @@
      "sourceName": "Israel Ministry of Health: new drugs registered in the Israeli Drug Registry – April–May 2026",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "country": "CH",
+     "regulator": "Swissmedic",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-10-08",
+     "opinion": null,
+     "expected": null,
+     "type": "Authorisation of a human medicine with a new active substance",
+     "indication": null,
+     "source": "https://www.swissmedic.ch/swissmedic/en/home/humanarzneimittel/authorisations/new-medicines.html",
+     "sourceName": "Swissmedic: authorised medicines with new active substances",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -778,9 +861,12 @@
    "id": "aumolertinib",
    "inn": "aumolertinib",
    "brands": [
-    "Velarion"
+    "Velarion",
+    "Aumseqa"
    ],
-   "sponsors": [],
+   "sponsors": [
+    "SFL Pharmaceuticals Deutschland GmbH"
+   ],
    "records": [
     {
      "country": "AU",
@@ -796,6 +882,21 @@
      "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "regulator": "EMA / European Commission",
+     "status": "Recommended",
+     "opinion": "2026-11-12",
+     "decision": null,
+     "type": "CHMP positive opinion · European Commission decision pending",
+     "indication": "Carcinoma, Non-Small-Cell Lung",
+     "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/aumseqa",
+     "sourceName": "EMA medicine page: Aumseqa",
+     "confidence": "regulator",
+     "submitted": null,
+     "expected": null,
+     "country": "EU",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -985,7 +1086,8 @@
     "Baxfendy"
    ],
    "sponsors": [
-    "AstraZeneca Canada Inc"
+    "AstraZeneca Canada Inc",
+    "AstraZeneca AB"
    ],
    "records": [
     {
@@ -1031,6 +1133,21 @@
      "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "regulator": "EMA / European Commission",
+     "status": "Recommended",
+     "opinion": "2026-11-12",
+     "decision": null,
+     "type": "CHMP positive opinion · European Commission decision pending",
+     "indication": "Hypertension",
+     "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/baxfendy",
+     "sourceName": "EMA medicine page: Baxfendy",
+     "confidence": "regulator",
+     "submitted": null,
+     "expected": null,
+     "country": "EU",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -1049,7 +1166,7 @@
      "submitted": null,
      "decision": null,
      "expected": "2026-11-27",
-     "type": "NDA · PDUFA target date",
+     "type": "NDA · PDUFA target date · target date passed; not on FDA's novel approvals list as of 1 Dec 2026 (outcome not published)",
      "indication": "Limb-girdle muscular dystrophy type 2I/R9",
      "source": "https://www.biospace.com/press-releases/bridgebio-announces-fda-acceptance-and-priority-review-of-nda-for-bbp-418-for-lgmd2i-r9",
      "sourceName": "BridgeBio press release (2026-05-27)",
@@ -1240,6 +1357,36 @@
      "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "regulator": "Taiwan FDA",
+     "status": "Approved",
+     "decision": "2026-11-24",
+     "type": "Drug licence issued (衛部藥輸字第029259號)",
+     "source": "https://data.gov.tw/en/datasets/9122",
+     "sourceName": "Taiwan FDA open data: all drug product approvals",
+     "confidence": "regulator",
+     "submitted": null,
+     "opinion": null,
+     "expected": null,
+     "indication": null,
+     "country": "TW",
+     "checked": "2026-12-01"
+    },
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-08-24",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -1337,24 +1484,27 @@
   {
    "id": "bezuclastinib",
    "inn": "bezuclastinib",
-   "brands": [],
+   "brands": [
+    "Ekitna"
+   ],
    "sponsors": [
     "Cogent Biosciences"
    ],
    "records": [
     {
      "country": "US",
-     "regulator": "FDA",
-     "status": "Under review",
+     "regulator": "FDA (CDER)",
+     "status": "Approved",
      "submitted": null,
-     "decision": null,
-     "expected": "2026-11-30",
-     "type": "NDA · PDUFA target date · with sunitinib; a second bezuclastinib date of 30 Dec is also listed",
-     "indication": null,
-     "source": "https://www.biospace.com/press-releases/cogent-biosciences-announces-fda-acceptance-of-new-drug-application-nda-with-priority-review-for-bezuclastinib-in-combination-with-sunitinib-for-patients-with-gist",
-     "sourceName": "Cogent Biosciences press release, 28 May 2026",
-     "confidence": "company",
-     "checked": "2026-10-30"
+     "decision": "2026-11-24",
+     "opinion": null,
+     "expected": null,
+     "type": "Novel drug (CDER new molecular entity / new therapeutic biologic)",
+     "indication": "Advanced gastrointestinal stromal tumours, with sunitinib, after imatinib",
+     "source": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+     "sourceName": "FDA Novel Drug Approvals 2026",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -1780,6 +1930,56 @@
    ]
   },
   {
+   "id": "cemdisiran",
+   "inn": "cemdisiran",
+   "brands": [
+    "Livsayis"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "US",
+     "regulator": "FDA (CDER)",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11-18",
+     "opinion": null,
+     "expected": null,
+     "type": "Novel drug (CDER new molecular entity / new therapeutic biologic)",
+     "indication": "Anti-AChR antibody-positive generalised myasthenia gravis",
+     "source": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+     "sourceName": "FDA Novel Drug Approvals 2026",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "cenobamate",
+   "inn": "cenobamate",
+   "brands": [
+    "Xcopri"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-09-16",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
    "id": "centanafadine",
    "inn": "centanafadine",
    "brands": [
@@ -2195,7 +2395,7 @@
      "submitted": null,
      "decision": null,
      "expected": "2026-11-28",
-     "type": "NDA · PDUFA target date",
+     "type": "NDA · PDUFA target date · target date passed; not on FDA's novel approvals list as of 1 Dec 2026 (outcome not published)",
      "indication": "Prevention of surgical site infection",
      "source": "https://www.assyro.com/tools/pdufa-calendar/2026/november",
      "sourceName": "Third-party PDUFA calendar (Assyro)",
@@ -2257,17 +2457,17 @@
     {
      "country": "EU",
      "regulator": "EMA / European Commission",
-     "status": "Recommended",
+     "status": "Approved",
      "opinion": "2026-10-15",
-     "decision": null,
-     "type": "CHMP positive opinion · European Commission decision pending · orphan",
+     "decision": "2026-11-16",
+     "type": "European Commission marketing authorisation · orphan · accelerated assessment",
      "indication": "Metastatic pancreatic adenocarcinoma",
      "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/rasonque",
      "sourceName": "EMA medicine page: Rasonque",
      "confidence": "regulator",
      "submitted": null,
      "expected": null,
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -2605,6 +2805,21 @@
      "sourceName": "TGA: Prescription medicines registrations (filtered: 2026, NCE/NBE, new combination; last updated 25 Sep 2026)",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "country": "CH",
+     "regulator": "Swissmedic",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-10-09",
+     "opinion": null,
+     "expected": null,
+     "type": "Authorisation of a human medicine with a new active substance",
+     "indication": null,
+     "source": "https://www.swissmedic.ch/swissmedic/en/home/humanarzneimittel/authorisations/new-medicines.html",
+     "sourceName": "Swissmedic: authorised medicines with new active substances",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -2623,7 +2838,7 @@
      "submitted": null,
      "decision": null,
      "expected": "2026-11-22",
-     "type": "BLA · PDUFA target date",
+     "type": "BLA · PDUFA target date · target date passed; not on FDA's novel approvals list as of 1 Dec 2026 (outcome not published)",
      "indication": "Duchenne muscular dystrophy",
      "source": "https://www.sec.gov/Archives/edgar/data/0001133869/000110465926100071/capr-20260824x8k.htm",
      "sourceName": "Capricor SEC 8-K, 24 Aug 2026",
@@ -2748,7 +2963,7 @@
      "submitted": null,
      "decision": null,
      "expected": "2026-11-14",
-     "type": "NDA · PDUFA target date · new indication for an approved drug",
+     "type": "NDA · PDUFA target date · new indication for an approved drug · target date passed; not on FDA's novel approvals list as of 1 Dec 2026 (outcome not published)",
      "indication": "Acute treatment of agitation",
      "source": "https://www.assyro.com/tools/pdufa-calendar/2026/november",
      "sourceName": "Third-party PDUFA calendar (Assyro)",
@@ -2804,6 +3019,31 @@
      "sourceName": "FDA Novel Drug Approvals 2026",
      "confidence": "regulator",
      "checked": "2026-10-29"
+    }
+   ]
+  },
+  {
+   "id": "diroximel",
+   "inn": "diroximel",
+   "brands": [
+    "Vumerity"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-06-19",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -2972,6 +3212,46 @@
      "sourceName": "Health Canada Submissions Under Review: completed",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-03-06",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "dordaviprone",
+   "inn": "dordaviprone",
+   "brands": [
+    "Modeyso"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-09-16",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -3166,6 +3446,31 @@
    ]
   },
   {
+   "id": "emapalumab",
+   "inn": "emapalumab",
+   "brands": [
+    "Gamifant"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-09-16",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
    "id": "enlicitide-decanoate",
    "inn": "enlicitide decanoate",
    "brands": [
@@ -3320,6 +3625,21 @@
      "sourceName": "MFDS Drug Safety Nara (nedrug): product approval record",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-09-16",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -3715,6 +4035,31 @@
    ]
   },
   {
+   "id": "freeze-dried-live-attenuated-measles-mumps-rubella-combined-vaccine",
+   "inn": "freeze-dried live attenuated measles-mumps-rubella combined vaccine",
+   "brands": [
+    "Mimrit"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-05-11",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
    "id": "fruquintinib",
    "inn": "fruquintinib",
    "brands": [
@@ -3848,6 +4193,21 @@
      "sourceName": "Health Canada Submissions Under Review: completed",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-03-23",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -3996,6 +4356,36 @@
      "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "country": "US",
+     "regulator": "FDA (CDER)",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11-13",
+     "opinion": null,
+     "expected": null,
+     "type": "Novel drug (CDER new molecular entity / new therapeutic biologic)",
+     "indication": "Anti-AChR antibody-positive generalised myasthenia gravis",
+     "source": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+     "sourceName": "FDA Novel Drug Approvals 2026",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
+    },
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-09-16",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -4094,7 +4484,9 @@
   {
    "id": "giredestrant",
    "inn": "giredestrant",
-   "brands": [],
+   "brands": [
+    "Wilserdly"
+   ],
    "sponsors": [
     "Genentech (Roche)",
     "Roche"
@@ -4102,31 +4494,18 @@
    "records": [
     {
      "country": "US",
-     "regulator": "FDA",
-     "status": "Under review",
+     "regulator": "FDA (CDER)",
+     "status": "Approved",
      "submitted": null,
-     "decision": null,
-     "expected": "2026-11-30",
-     "type": "NDA · PDUFA target date",
-     "indication": "Breast cancer, adjuvant setting",
-     "source": "https://www.assyro.com/tools/pdufa-calendar/2026/november",
-     "sourceName": "Third-party PDUFA calendar (Assyro)",
-     "confidence": "thirdparty",
-     "checked": "2026-10-29"
-    },
-    {
-     "country": "US",
-     "regulator": "FDA",
-     "status": "Under review",
-     "submitted": null,
-     "decision": null,
-     "expected": "2026-12-18",
-     "type": "NDA · PDUFA target date · with everolimus",
-     "indication": null,
-     "source": "https://www.assyro.com/tools/pdufa-calendar/2026/december",
-     "sourceName": "Third-party PDUFA calendar (Assyro)",
-     "confidence": "thirdparty",
-     "checked": "2026-10-29"
+     "decision": "2026-11-16",
+     "opinion": null,
+     "expected": null,
+     "type": "Novel drug (CDER new molecular entity / new therapeutic biologic)",
+     "indication": "ER-positive, HER2-negative, ESR1-mutated advanced breast cancer after endocrine therapy",
+     "source": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+     "sourceName": "FDA Novel Drug Approvals 2026",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -4168,17 +4547,17 @@
     {
      "country": "EU",
      "regulator": "EMA / European Commission",
-     "status": "Recommended",
+     "status": "Approved",
      "opinion": "2026-09-17",
-     "decision": null,
-     "type": "CHMP positive opinion · European Commission decision pending",
+     "decision": "2026-11-12",
+     "type": "European Commission marketing authorisation",
      "indication": "Short bowel syndrome",
      "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/zeydovio",
      "sourceName": "EMA medicine page: Zeydovio",
      "confidence": "regulator",
      "submitted": null,
      "expected": null,
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -4490,7 +4869,8 @@
    "sponsors": [
     "Janssen-Cilag International N.V.",
     "Janssen Inc",
-    "Janssen-Cilag International"
+    "Janssen-Cilag International",
+    "Janssen-cilag Limited"
    ],
    "records": [
     {
@@ -4581,6 +4961,36 @@
      "sourceName": "NMPA 创新药品名录: 国家药监局批准盐酸伊可白滞素片上市",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "regulator": "MHRA",
+     "status": "Approved",
+     "decision": "2026-10-23",
+     "type": "UK marketing authorisation granted (PL 00242/0781)",
+     "source": "https://www.gov.uk/government/publications/marketing-authorisations-granted-in-2026",
+     "sourceName": "MHRA: Marketing authorisations granted in 2026 (15 Oct to 31 Oct 2026)",
+     "confidence": "regulator",
+     "submitted": null,
+     "opinion": null,
+     "expected": null,
+     "indication": null,
+     "country": "UK",
+     "checked": "2026-12-01"
+    },
+    {
+     "country": "CH",
+     "regulator": "Swissmedic",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-10-07",
+     "opinion": null,
+     "expected": null,
+     "type": "Authorisation of a human medicine with a new active substance",
+     "indication": null,
+     "source": "https://www.swissmedic.ch/swissmedic/en/home/humanarzneimittel/authorisations/new-medicines.html",
+     "sourceName": "Swissmedic: authorised medicines with new active substances",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -5047,11 +5457,15 @@
    "id": "insulin-aspart",
    "inn": "insulin aspart",
    "brands": [
-    "Dazparda"
+    "Dazparda",
+    "Donrafylix",
+    "Garzulys"
    ],
    "sponsors": [
     "Gan & Lee Pharmaceuticals Europe GmbH",
-    "Sandoz GmbH"
+    "Sandoz GmbH",
+    "Kuraci",
+    "Sciencepharma Sp. z o.o"
    ],
    "records": [
     {
@@ -5068,6 +5482,36 @@
      "submitted": null,
      "expected": null,
      "checked": "2026-10-30"
+    },
+    {
+     "regulator": "EMA / European Commission",
+     "status": "Recommended",
+     "opinion": "2026-11-12",
+     "decision": null,
+     "type": "CHMP positive opinion · European Commission decision pending · biosimilar",
+     "indication": "Diabetes Mellitus",
+     "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/donrafylix",
+     "sourceName": "EMA medicine page: Donrafylix",
+     "confidence": "regulator",
+     "submitted": null,
+     "expected": null,
+     "country": "EU",
+     "checked": "2026-12-01"
+    },
+    {
+     "regulator": "EMA / European Commission",
+     "status": "Recommended",
+     "opinion": "2026-11-12",
+     "decision": null,
+     "type": "CHMP positive opinion · European Commission decision pending · biosimilar",
+     "indication": "Diabetes Mellitus",
+     "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/garzulys",
+     "sourceName": "EMA medicine page: Garzulys",
+     "confidence": "regulator",
+     "submitted": null,
+     "expected": null,
+     "country": "EU",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -5243,6 +5687,31 @@
    ]
   },
   {
+   "id": "insulin-icodec-and-semaglutide",
+   "inn": "insulin icodec and semaglutide",
+   "brands": [
+    "Kyinsu"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-02-19",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
    "id": "insulin-lispro",
    "inn": "insulin lispro",
    "brands": [
@@ -5271,6 +5740,31 @@
    ]
   },
   {
+   "id": "isotretinoin",
+   "inn": "isotretinoin",
+   "brands": [
+    "Isotrex"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-06-19",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
    "id": "ivonescimab",
    "inn": "ivonescimab",
    "brands": [],
@@ -5285,7 +5779,7 @@
      "submitted": null,
      "decision": null,
      "expected": "2026-11-14",
-     "type": "BLA · PDUFA target date · with chemotherapy",
+     "type": "BLA · PDUFA target date · with chemotherapy · target date passed; not on FDA's novel approvals list as of 1 Dec 2026 (outcome not published)",
      "indication": "EGFR-mutated locally advanced or metastatic non-squamous NSCLC after prior EGFR TKI therapy, with chemotherapy",
      "source": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000006/a2026_prx0129xfdablaacce.htm",
      "sourceName": "Summit Therapeutics press release (SEC 8-K), 29 Jan 2026",
@@ -5522,17 +6016,17 @@
     {
      "country": "EU",
      "regulator": "EMA / European Commission",
-     "status": "Recommended",
+     "status": "Approved",
      "opinion": "2026-07-23",
-     "decision": null,
-     "type": "CHMP positive opinion · European Commission decision pending",
+     "decision": "2026-09-18",
+     "type": "European Commission marketing authorisation",
      "indication": "Primary hypercholesterolaemia or mixed dyslipidaemia",
      "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyrokaul",
      "sourceName": "EMA medicine page: Lyrokaul",
      "confidence": "regulator",
      "submitted": null,
      "expected": null,
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -6044,6 +6538,31 @@
    ]
   },
   {
+   "id": "milnacipran",
+   "inn": "milnacipran",
+   "brands": [
+    "Milnacipran Rivopharm"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "CH",
+     "regulator": "Swissmedic",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-10-30",
+     "opinion": null,
+     "expected": null,
+     "type": "Authorisation of a human medicine with a new active substance",
+     "indication": null,
+     "source": "https://www.swissmedic.ch/swissmedic/en/home/humanarzneimittel/authorisations/new-medicines.html",
+     "sourceName": "Swissmedic: authorised medicines with new active substances",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
    "id": "milsaperidone",
    "inn": "milsaperidone",
    "brands": [
@@ -6232,7 +6751,7 @@
      "submitted": null,
      "decision": null,
      "expected": "2026-11-01",
-     "type": "NDA · PDUFA target date · new indication for an approved drug",
+     "type": "NDA · PDUFA target date · new indication for an approved drug · target date passed; not on FDA's novel approvals list as of 1 Dec 2026 (outcome not published)",
      "indication": "Sickle cell disease",
      "source": "https://www.biospace.com/press-releases/u-s-fda-grants-priority-review-to-agios-snda-for-mitapivat-in-sickle-cell-disease",
      "sourceName": "Agios press release, 7 Jul 2026",
@@ -6256,7 +6775,7 @@
      "submitted": null,
      "decision": null,
      "expected": "2026-11-22",
-     "type": "BLA · PDUFA target date · review extended by 3 months",
+     "type": "BLA · PDUFA target date · review extended by 3 months · target date passed; not on FDA's novel approvals list as of 1 Dec 2026 (outcome not published)",
      "indication": "Autoimmune pulmonary alveolar proteinosis",
      "source": "https://www.businesswire.com/news/home/20260415775650/en",
      "sourceName": "Savara press release, 15 Apr 2026",
@@ -6268,8 +6787,12 @@
   {
    "id": "mosunetuzumab",
    "inn": "mosunetuzumab",
-   "brands": [],
-   "sponsors": [],
+   "brands": [
+    "Lunsumio Sc"
+   ],
+   "sponsors": [
+    "Produtos Roche Químicos E Farmacêuticos S.a."
+   ],
    "records": [
     {
      "country": "CA",
@@ -6285,6 +6808,21 @@
      "sourceName": "Health Canada Submissions Under Review: completed",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "regulator": "ANVISA",
+     "status": "Approved",
+     "decision": "2026-08-24",
+     "type": "ANVISA registration (biological product; registration no. 101000680) · date the registration process was completed · subcutaneous form (Lunsumio SC); no earlier Brazilian registration in ANVISA's file",
+     "source": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "sourceName": "ANVISA open data: registered medicines",
+     "confidence": "regulator",
+     "submitted": null,
+     "opinion": null,
+     "expected": null,
+     "indication": null,
+     "country": "BR",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -6507,24 +7045,27 @@
   {
    "id": "neladalkib",
    "inn": "neladalkib",
-   "brands": [],
+   "brands": [
+    "Nelkarmi"
+   ],
    "sponsors": [
     "Nuvalent"
    ],
    "records": [
     {
      "country": "US",
-     "regulator": "FDA",
-     "status": "Under review",
+     "regulator": "FDA (CDER)",
+     "status": "Approved",
      "submitted": null,
-     "decision": null,
-     "expected": "2026-11-27",
-     "type": "NDA · PDUFA target date",
-     "indication": "TKI-pretreated advanced ALK-positive NSCLC",
-     "source": "https://www.assyro.com/tools/pdufa-calendar/2026/november",
-     "sourceName": "Third-party PDUFA calendar (Assyro)",
-     "confidence": "thirdparty",
-     "checked": "2026-10-29"
+     "decision": "2026-11-17",
+     "opinion": null,
+     "expected": null,
+     "type": "Novel drug (CDER new molecular entity / new therapeutic biologic)",
+     "indication": "ALK-positive locally advanced or metastatic NSCLC after prior therapy",
+     "source": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+     "sourceName": "FDA Novel Drug Approvals 2026",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -6671,6 +7212,31 @@
      "sourceName": "SFDA news: registration of Jascayd (nerandomilast)",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    }
+   ]
+  },
+  {
+   "id": "netarsudil",
+   "inn": "netarsudil",
+   "brands": [
+    "Rhopressa"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-06-19",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -7305,6 +7871,21 @@
      "sourceName": "NMPA 创新药品名录: 国家药监局批准奥普雷顿片上市",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-08-24",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -7634,7 +8215,8 @@
    "sponsors": [
     "Organon N.V.",
     "Biosimilar Collaborations Ireland Limited",
-    "Shanghai Henlius Biotech, Inc."
+    "Shanghai Henlius Biotech, Inc.",
+    "Biocon Biologics Ireland Limited"
    ],
    "records": [
     {
@@ -7681,13 +8263,30 @@
      "submitted": null,
      "expected": null,
      "checked": "2026-10-30"
+    },
+    {
+     "regulator": "EMA / European Commission",
+     "status": "Approved",
+     "opinion": null,
+     "decision": "2026-11-13",
+     "type": "European Commission marketing authorisation · biosimilar",
+     "indication": "Breast Neoplasms",
+     "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/pebrilzo",
+     "sourceName": "EMA medicine page: Pebrilzo",
+     "confidence": "regulator",
+     "submitted": null,
+     "expected": null,
+     "country": "EU",
+     "checked": "2026-12-01"
     }
    ]
   },
   {
    "id": "pimicotinib",
    "inn": "pimicotinib",
-   "brands": [],
+   "brands": [
+    "Pimjetmi"
+   ],
    "sponsors": [],
    "records": [
     {
@@ -7704,6 +8303,36 @@
      "sourceName": "Health Canada Submissions Under Review: completed",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "country": "US",
+     "regulator": "FDA (CDER)",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11-13",
+     "opinion": null,
+     "expected": null,
+     "type": "Novel drug (CDER new molecular entity / new therapeutic biologic)",
+     "indication": "Symptomatic tenosynovial giant cell tumour",
+     "source": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+     "sourceName": "FDA Novel Drug Approvals 2026",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
+    },
+    {
+     "country": "CH",
+     "regulator": "Swissmedic",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-10-15",
+     "opinion": null,
+     "expected": null,
+     "type": "Authorisation of a human medicine with a new active substance",
+     "indication": null,
+     "source": "https://www.swissmedic.ch/swissmedic/en/home/humanarzneimittel/authorisations/new-medicines.html",
+     "sourceName": "Swissmedic: authorised medicines with new active substances",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -7746,6 +8375,31 @@
      "sourceName": "TGA: Prescription medicines registrations (filtered: 2026, NCE/NBE, new combination; last updated 25 Sep 2026)",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    }
+   ]
+  },
+  {
+   "id": "pitolisant",
+   "inn": "pitolisant",
+   "brands": [
+    "Wakix"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-09-16",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -7819,15 +8473,15 @@
      "regulator": "TGA",
      "status": "Approved",
      "submitted": null,
-     "decision": "2026-04-22",
+     "decision": "2026-04-24",
      "expected": null,
      "opinion": null,
-     "type": "Registration · new chemical/biological entity or new combination (NCE/NBE)",
+     "type": "Registration · new chemical/biological entity or new combination (NCE/NBE) · date from TGA's product page; TGA's registrations list shows 22 April 2026",
      "indication": null,
-     "source": "https://www.tga.gov.au/resources/prescription-medicines-registrations",
+     "source": "https://www.tga.gov.au/resources/prescription-medicines-registrations/redemplo-arrowhead-australia-pty-ltd",
      "sourceName": "TGA: Prescription medicines registrations (filtered: 2026, NCE/NBE, new combination; last updated 25 Sep 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     },
     {
      "country": "CN",
@@ -7843,6 +8497,21 @@
      "sourceName": "NMPA 创新药品名录: 国家药监局批准普乐司兰钠注射液上市",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "regulator": "MHRA",
+     "status": "Approved",
+     "decision": "2026-10-19",
+     "type": "UK marketing authorisation granted (PL 61534/0001)",
+     "source": "https://www.gov.uk/government/publications/marketing-authorisations-granted-in-2026",
+     "sourceName": "MHRA: Marketing authorisations granted in 2026 (15 Oct to 31 Oct 2026)",
+     "confidence": "regulator",
+     "submitted": null,
+     "opinion": null,
+     "expected": null,
+     "indication": null,
+     "country": "UK",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -7887,7 +8556,7 @@
      "submitted": null,
      "decision": null,
      "expected": "2026-11-30",
-     "type": "BLA · PDUFA target date",
+     "type": "BLA · PDUFA target date · target date passed; not on FDA's novel approvals list as of 1 Dec 2026 (outcome not published)",
      "indication": null,
      "source": "https://www.biospace.com/press-releases/vertex-announces-us-fda-acceptance-of-biologics-license-application-for-accelerated-approval-of-povetacicept-in-iga-nephropathy",
      "sourceName": "Vertex press release (2026-06-02)",
@@ -7926,17 +8595,17 @@
     {
      "country": "EU",
      "regulator": "EMA / European Commission",
-     "status": "Recommended",
+     "status": "Approved",
      "opinion": "2026-09-17",
-     "decision": null,
-     "type": "CHMP positive opinion · European Commission decision pending",
+     "decision": "2026-11-12",
+     "type": "European Commission marketing authorisation",
      "indication": "Moderate to severe hidradenitis suppurativa",
      "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/povofortay",
      "sourceName": "EMA medicine page: Povofortay",
      "confidence": "regulator",
      "submitted": null,
      "expected": null,
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -8027,17 +8696,17 @@
     {
      "country": "EU",
      "regulator": "EMA / European Commission",
-     "status": "Recommended",
+     "status": "Approved",
      "opinion": "2026-09-17",
-     "decision": null,
-     "type": "CHMP positive opinion · European Commission decision pending",
+     "decision": "2026-11-12",
+     "type": "European Commission marketing authorisation",
      "indication": "Rabies pre- and post-exposure prophylaxis",
      "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/vaxrabeo",
      "sourceName": "EMA medicine page: VaxRabeo",
      "confidence": "regulator",
      "submitted": null,
      "expected": null,
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -8540,6 +9209,31 @@
    ]
   },
   {
+   "id": "ribitol",
+   "inn": "ribitol",
+   "brands": [
+    "Welgemda"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "US",
+     "regulator": "FDA (CDER)",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11-23",
+     "opinion": null,
+     "expected": null,
+     "type": "Novel drug (CDER new molecular entity / new therapeutic biologic)",
+     "indication": "Limb-girdle muscular dystrophy type 2I/R9",
+     "source": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+     "sourceName": "FDA Novel Drug Approvals 2026",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
    "id": "rifapentine",
    "inn": "rifapentine",
    "brands": [],
@@ -8643,6 +9337,31 @@
      "sourceName": "HSA Listing of approvals",
      "confidence": "regulator",
      "checked": "2026-10-29"
+    }
+   ]
+  },
+  {
+   "id": "risovalisib",
+   "inn": "risovalisib",
+   "brands": [
+    "Haizexin"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-03-23",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -8906,7 +9625,7 @@
      "submitted": null,
      "decision": null,
      "expected": "2026-11-27",
-     "type": "NDA · PDUFA target date",
+     "type": "NDA · PDUFA target date · target date passed; not on FDA's novel approvals list as of 1 Dec 2026 (outcome not published)",
      "indication": "Primary biliary cholangitis",
      "source": "https://www.biospace.com/press-releases/zydus-therapeutics-new-drug-application-nda-for-saroglitazar-to-treat-primary-biliary-cholangitis-pbc-granted-priority-review-by-the-us-fda",
      "sourceName": "Zydus Therapeutics press release (2026-05-28)",
@@ -9181,17 +9900,17 @@
     {
      "country": "EU",
      "regulator": "EMA / European Commission",
-     "status": "Recommended",
+     "status": "Approved",
      "opinion": "2026-09-17",
-     "decision": null,
-     "type": "CHMP positive opinion · European Commission decision pending",
+     "decision": "2026-11-12",
+     "type": "European Commission marketing authorisation",
      "indication": "Maintenance treatment of advanced high-grade ovarian cancer",
      "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/sepalna",
      "sourceName": "EMA medicine page: Sepalna",
      "confidence": "regulator",
      "submitted": null,
      "expected": null,
-     "checked": "2026-10-30"
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -9281,6 +10000,31 @@
    ]
   },
   {
+   "id": "setmelanotide",
+   "inn": "setmelanotide",
+   "brands": [
+    "Imcivree"
+   ],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-08-24",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
    "id": "sevabertinib",
    "inn": "sevabertinib",
    "brands": [
@@ -9365,6 +10109,21 @@
      "sourceName": "Israel Ministry of Health: new drugs registered in the Israeli Drug Registry – August 2026",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-08-24",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -9390,6 +10149,33 @@
      "decision": null,
      "expected": null,
      "opinion": null
+    }
+   ]
+  },
+  {
+   "id": "sintilimab",
+   "inn": "sintilimab",
+   "brands": [
+    "Zybrivo"
+   ],
+   "sponsors": [
+    "Fortvita Biologics (Ireland) Limited"
+   ],
+   "records": [
+    {
+     "regulator": "EMA / European Commission",
+     "status": "Recommended",
+     "opinion": "2026-11-12",
+     "decision": null,
+     "type": "CHMP positive opinion · European Commission decision pending",
+     "indication": "Carcinoma, Non-Small-Cell Lung",
+     "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/zybrivo",
+     "sourceName": "EMA medicine page: Zybrivo",
+     "confidence": "regulator",
+     "submitted": null,
+     "expected": null,
+     "country": "EU",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -10408,6 +11194,21 @@
      "sourceName": "TGA: Prescription medicines under evaluation (filtered: 2026, types A and B; last updated 21 Sep 2026)",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "country": "JP",
+     "regulator": "MHLW / PMDA",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11-16",
+     "opinion": null,
+     "expected": null,
+     "type": "New drug approval · new active ingredient in Japan",
+     "indication": null,
+     "source": "https://www.kegg.jp/kegg/drug/br08328.html",
+     "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
+     "confidence": "database",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -10658,24 +11459,27 @@
   {
    "id": "venglustat",
    "inn": "venglustat",
-   "brands": [],
+   "brands": [
+    "Infilbray"
+   ],
    "sponsors": [
     "Sanofi"
    ],
    "records": [
     {
      "country": "US",
-     "regulator": "FDA",
-     "status": "Under review",
+     "regulator": "FDA (CDER)",
+     "status": "Approved",
      "submitted": null,
-     "decision": null,
-     "expected": "2026-11-25",
-     "type": "NDA · PDUFA target date",
-     "indication": "Type 3 Gaucher disease",
-     "source": "https://www.sec.gov/Archives/edgar/data/0001121404/000119312526260613/d123884dex991.htm",
-     "sourceName": "Sanofi press release (SEC 6-K Ex. 99.1), 28 May 2026",
-     "confidence": "company",
-     "checked": "2026-10-30"
+     "decision": "2026-11-18",
+     "opinion": null,
+     "expected": null,
+     "type": "Novel drug (CDER new molecular entity / new therapeutic biologic)",
+     "indication": "Neurological symptoms of type 3 Gaucher disease",
+     "source": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+     "sourceName": "FDA Novel Drug Approvals 2026",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -12010,7 +12814,7 @@
   "EU": "All 2026 European Commission authorisations and CHMP positive opinions for new medicines, from EMA's official medicines data (generics and hybrid copies of old substances excluded). Includes the date of the CHMP opinion and of the Commission decision.",
   "CA": "All submissions under review, with the date each was accepted (to 30 Sep 2026), and every 2026 decision on a new active substance or biosimilar, with acceptance and decision dates.",
   "CH": "2026 authorisations of medicines with new active substances.",
-  "JP": "2026 approvals: PMDA's official list (to February 2026) plus later approvals compiled by KEGG from Japanese regulatory records.",
+  "JP": "2026 approvals of new active ingredients in Japan (MHLW/PMDA), from PMDA's approved-products list (to February 2026) and the KEGG database (all of 2026, to 16 November). Some are drugs approved elsewhere years earlier ('drug lag').",
   "SG": "2026 new drug approvals (NDA-1 and NDA-2). HSA does not list indications.",
   "UK": "2026 MHRA licences (fortnightly PDF lists) for drugs tracked elsewhere in this register, plus selected new active substances. MHRA's lists don't flag new substances, so this isn't a complete list of UK new medicines.",
   "AU": "2026 registrations of new chemical/biological entities and new combinations (to 25 Sep 2026), and applications under evaluation accepted in 2026 (to 21 Sep 2026), with the month accepted. From TGA lists saved by Salish Seven; new-indication applications are shown only for drugs tracked elsewhere.",
@@ -12043,6 +12847,26 @@
    "country": "EU",
    "inn": "furosemide",
    "reason": "old substance in a new formulation or hybrid application, not a new medicine"
+  },
+  {
+   "country": "UK",
+   "inn": "leniolisib",
+   "reason": "UK first licensed Sep 2024 (MHRA); 2026 licence is a new form"
+  },
+  {
+   "country": "UK",
+   "inn": "zonisamide",
+   "reason": "generic of an old substance"
+  },
+  {
+   "country": "UK",
+   "inn": "mosunetuzumab",
+   "reason": "UK first licensed in 2022; 2026 licence is a new form"
+  },
+  {
+   "country": "TW",
+   "inn": "bempedoic acid",
+   "reason": "Taiwan first licensed bempedoic acid (Nilemdo) in Nov 2024; 2026 licence is a combination"
   }
  ]
 }
