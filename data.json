@@ -1276,9 +1276,7 @@
    "brands": [
     "Lytenava"
    ],
-   "sponsors": [
-    "Sandoz Canada Incorporated"
-   ],
+   "sponsors": [],
    "records": [
     {
      "country": "US",
@@ -1293,7 +1291,17 @@
      "sourceName": "FDA Novel Drug Approvals 2026",
      "confidence": "regulator",
      "checked": "2026-10-29"
-    },
+    }
+   ]
+  },
+  {
+   "id": "bevacizumab-biosimilar-sandoz",
+   "inn": "bevacizumab (biosimilar)",
+   "brands": [],
+   "sponsors": [
+    "Sandoz Canada Incorporated"
+   ],
+   "records": [
     {
      "country": "CA",
      "regulator": "Health Canada",
