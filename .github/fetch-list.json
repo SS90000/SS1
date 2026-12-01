@@ -1,20 +1,14 @@
 [
- {
-  "name": "hc",
-  "url": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-completed.html"
- },
- {
-  "name": "hc",
-  "url": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-completed.html/1000"
- },
- {
-  "name": "hc",
-  "url": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html"
- },
- {
-  "name": "in",
-  "url": "https://cdsco.gov.in/opencms/opencms/en/Approval_new/Approved-New-Drugs/",
-  "follow": "\\.pdf$",
-  "max": 6
- }
+ {"name":"us","url":"https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"},
+ {"name":"ema","url":"https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"},
+ {"name":"mhra","url":"https://www.gov.uk/government/publications/marketing-authorisations-granted-in-2026","follow":"\\.pdf$","max":30},
+ {"name":"tw","url":"https://data.fda.gov.tw/data/opendata/export/36/csv"},
+ {"name":"br","url":"https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv"},
+ {"name":"jp","url":"https://www.kegg.jp/kegg/drug/br08328.html"},
+ {"name":"jp","url":"https://www.pmda.go.jp/english/review-services/reviews/approved-information/drugs/0002.html","follow":"\\.(pdf|xlsx?)$","max":6},
+ {"name":"ch","url":"https://www.swissmedic.ch/swissmedic/en/home/humanarzneimittel/authorisations/new-medicines.html"},
+ {"name":"sg","url":"https://www.hsa.gov.sg/therapeutic-products/registration-of-therapeutic-products/tools-and-resources/listing-of-approvals-and-post-registration-actions/listing-of-approvals/"},
+ {"name":"in","url":"https://cdsco.gov.in/opencms/opencms/en/Approval_new/Approved-New-Drugs/","follow":"download_file_division","max":3},
+ {"name":"hc","url":"https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html"},
+ {"name":"hc","url":"https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-completed.html"}
 ]
