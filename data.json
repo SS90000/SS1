@@ -59,9 +59,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Ophthalmologicals",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -84,9 +84,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Ophthalmologicals",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -112,9 +112,9 @@
      "type": "Submission under review · new active substance · aligned review with HTA · therapeutic area: Cardiac therapy",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -229,21 +229,6 @@
      "checked": "2026-10-29"
     },
     {
-     "country": "CA",
-     "regulator": "Health Canada",
-     "status": "Under review",
-     "submitted": "2025-12",
-     "type": "Submission under review · new active substance · therapeutic area: Cardiac therapy",
-     "indication": null,
-     "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
-     "confidence": "regulator",
-     "checked": "2026-10-29",
-     "decision": null,
-     "expected": null,
-     "opinion": null
-    },
-    {
      "country": "EU",
      "regulator": "EMA / European Commission",
      "status": "Approved",
@@ -272,6 +257,21 @@
      "opinion": null,
      "indication": null,
      "checked": "2026-10-30"
+    },
+    {
+     "country": "CA",
+     "regulator": "Health Canada",
+     "status": "Approved",
+     "submitted": "2025-12-18",
+     "decision": "2026-10-14",
+     "opinion": null,
+     "expected": null,
+     "type": "Issued Notice of Compliance · new active substance · therapeutic area: Cardiac therapy · submission 300660",
+     "indication": null,
+     "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-completed.html",
+     "sourceName": "Health Canada: New drug submissions completed (as of 31 Oct 2026)",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -324,9 +324,9 @@
      "type": "Submission under review · biosimilar · aligned review with HTA · therapeutic area: Ophthalmologicals",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -520,9 +520,9 @@
      "type": "Submission under review · new active substance · conditional (NOC/c) pathway · aligned review with HTA · therapeutic area: Antineoplastic agents",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -650,9 +650,9 @@
      "type": "Submission under review · new active substance · aligned review with HTA · therapeutic area: Antithrombotic agents",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -862,7 +862,8 @@
    "inn": "aumolertinib",
    "brands": [
     "Velarion",
-    "Aumseqa"
+    "Aumseqa",
+    "Cybixxio"
    ],
    "sponsors": [
     "SFL Pharmaceuticals Deutschland GmbH"
@@ -897,6 +898,21 @@
      "expected": null,
      "country": "EU",
      "checked": "2026-12-01"
+    },
+    {
+     "country": "IL",
+     "regulator": "Ministry of Health (Pharmaceutical Division)",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-10",
+     "opinion": null,
+     "expected": null,
+     "type": "Registered in the Israeli Drug Registry (registration no. 182-97-38794-99) · listed in the Ministry's new registrations for October 2026; the Ministry publishes months, not exact dates",
+     "indication": null,
+     "source": "https://www.gov.il/he/departments/dynamiccollectors/new-israeli-drugs",
+     "sourceName": "Israel Ministry of Health: new drugs registered in the Israeli Drug Registry – October 2026",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -922,6 +938,21 @@
      "sourceName": "MFDS Drug Safety Nara (nedrug): product approval record",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "country": "IL",
+     "regulator": "Ministry of Health (Pharmaceutical Division)",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11",
+     "opinion": null,
+     "expected": null,
+     "type": "Registered in the Israeli Drug Registry (registration no. 183-58-38170-99) · listed in the Ministry's new registrations for November 2026; the Ministry publishes months, not exact dates",
+     "indication": null,
+     "source": "https://www.gov.il/he/departments/dynamiccollectors/new-israeli-drugs",
+     "sourceName": "Israel Ministry of Health: new drugs registered in the Israeli Drug Registry – November 2026",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -944,9 +975,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Immunosuppressants",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -1112,9 +1143,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Antihypertensives",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -1329,21 +1360,6 @@
      "checked": "2026-10-29"
     },
     {
-     "country": "CA",
-     "regulator": "Health Canada",
-     "status": "Under review",
-     "submitted": "2026-05",
-     "type": "Submission under review · new active substance · priority review · aligned review with HTA · therapeutic area: Antivirals for systemic use",
-     "indication": null,
-     "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
-     "confidence": "regulator",
-     "checked": "2026-10-29",
-     "decision": null,
-     "expected": null,
-     "opinion": null
-    },
-    {
      "country": "AU",
      "regulator": "TGA",
      "status": "Under review",
@@ -1386,6 +1402,21 @@
      "source": "https://www.kegg.jp/kegg/drug/br08328.html",
      "sourceName": "KEGG: New drug approvals in the USA, Europe and Japan",
      "confidence": "database",
+     "checked": "2026-12-01"
+    },
+    {
+     "country": "CA",
+     "regulator": "Health Canada",
+     "status": "Approved",
+     "submitted": "2026-05-05",
+     "decision": "2026-10-30",
+     "opinion": null,
+     "expected": null,
+     "type": "Issued Notice of Compliance · new active substance · priority review · aligned review with hta · therapeutic area: Antivirals for systemic use · submission 500584",
+     "indication": null,
+     "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-completed.html",
+     "sourceName": "Health Canada: New drug submissions completed (as of 31 Oct 2026)",
+     "confidence": "regulator",
      "checked": "2026-12-01"
     }
    ]
@@ -1457,9 +1488,9 @@
      "type": "Submission under review · biosimilar · therapeutic area: Antineoplastic agents",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -1530,6 +1561,29 @@
      "sourceName": "TGA: Prescription medicines registrations (filtered: 2026, NCE/NBE, new combination; last updated 25 Sep 2026)",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    }
+   ]
+  },
+  {
+   "id": "birch-triterpenes",
+   "inn": "birch triterpenes",
+   "brands": [],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "CA",
+     "regulator": "Health Canada",
+     "status": "Under review",
+     "submitted": "2026-10",
+     "decision": null,
+     "opinion": null,
+     "expected": null,
+     "type": "Submission under review · new active substance · Priority Review",
+     "indication": null,
+     "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -1639,9 +1693,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Drugs used in diabetes",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -1895,9 +1949,9 @@
      "type": "Submission under review · new active substance · third-party data pathway · therapeutic area: Antibacterials for systemic use",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -1920,9 +1974,9 @@
      "type": "Submission under review · new active substance · priority review · third-party data pathway · therapeutic area: Antibacterials for systemic use",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -2011,9 +2065,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Psychoanaleptics",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -2329,9 +2383,9 @@
      "type": "Submission under review · new active substance · aligned review with HTA · therapeutic area: Antineoplastic agents",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -2490,9 +2544,9 @@
      "type": "Submission under review · new active substance · aligned review with HTA · therapeutic area: Antineoplastic agents",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -2556,21 +2610,6 @@
    ],
    "records": [
     {
-     "country": "CA",
-     "regulator": "Health Canada",
-     "status": "Under review",
-     "submitted": "2025-12",
-     "type": "Submission under review · new active substance · therapeutic area: Antihemorrhagics",
-     "indication": null,
-     "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
-     "confidence": "regulator",
-     "checked": "2026-10-29",
-     "decision": null,
-     "expected": null,
-     "opinion": null
-    },
-    {
      "country": "EU",
      "regulator": "EMA / European Commission",
      "status": "Recommended",
@@ -2599,6 +2638,21 @@
      "sourceName": "SFDA news: registration of Frehemgo (denecimig)",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "country": "CA",
+     "regulator": "Health Canada",
+     "status": "Approved",
+     "submitted": "2025-12-08",
+     "decision": "2026-10-02",
+     "opinion": null,
+     "expected": null,
+     "type": "Issued Notice of Compliance · new active substance · access consortium work-sharing · therapeutic area: Antihemorrhagics · submission 302769",
+     "indication": null,
+     "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-completed.html",
+     "sourceName": "Health Canada: New drug submissions completed (as of 31 Oct 2026)",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -2820,6 +2874,21 @@
      "sourceName": "Swissmedic: authorised medicines with new active substances",
      "confidence": "regulator",
      "checked": "2026-12-01"
+    },
+    {
+     "country": "IL",
+     "regulator": "Ministry of Health (Pharmaceutical Division)",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11",
+     "opinion": null,
+     "expected": null,
+     "type": "Registered in the Israeli Drug Registry (registration no. 183-63-38778-00) · listed in the Ministry's new registrations for November 2026; the Ministry publishes months, not exact dates",
+     "indication": null,
+     "source": "https://www.gov.il/he/departments/dynamiccollectors/new-israeli-drugs",
+     "sourceName": "Israel Ministry of Health: new drugs registered in the Israeli Drug Registry – November 2026",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -2866,9 +2935,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Immunosuppressants",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -3869,9 +3938,9 @@
      "type": "Submission under review · biosimilar · aligned review with HTA · therapeutic area: Immunostimulants",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -4320,9 +4389,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Immunosuppressants",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -4405,9 +4474,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Psychoanaleptics",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -4525,9 +4594,9 @@
      "type": "Submission under review · new active substance · priority review · therapeutic area: Musculo-skeletal disorders",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -4622,9 +4691,9 @@
      "type": "Submission under review · biosimilar · aligned review with HTA · therapeutic area: Immunosuppressants",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -4753,9 +4822,9 @@
      "type": "Submission under review · new active substance · aligned review with HTA · therapeutic area: Immunosuppressants",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -4888,21 +4957,6 @@
      "checked": "2026-10-29"
     },
     {
-     "country": "CA",
-     "regulator": "Health Canada",
-     "status": "Under review",
-     "submitted": "2025-12",
-     "type": "Submission under review · new active substance · therapeutic area: Immunosuppressants",
-     "indication": null,
-     "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
-     "confidence": "regulator",
-     "checked": "2026-10-29",
-     "decision": null,
-     "expected": null,
-     "opinion": null
-    },
-    {
      "country": "JP",
      "regulator": "MHLW / PMDA",
      "status": "Approved",
@@ -4989,6 +5043,21 @@
      "indication": null,
      "source": "https://www.swissmedic.ch/swissmedic/en/home/humanarzneimittel/authorisations/new-medicines.html",
      "sourceName": "Swissmedic: authorised medicines with new active substances",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
+    },
+    {
+     "country": "KR",
+     "regulator": "MFDS",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11-30",
+     "opinion": null,
+     "expected": null,
+     "type": "Product approval · flagged as a new drug (신약) by MFDS · imported · product code 202603637",
+     "indication": null,
+     "source": "https://nedrug.mfds.go.kr/searchDrug?searchYn=true&searchDivision=detail&itemSeq=202603637",
+     "sourceName": "MFDS Drug Safety Nara (nedrug): product approval record",
      "confidence": "regulator",
      "checked": "2026-12-01"
     }
@@ -5087,9 +5156,9 @@
      "type": "Submission under review · new active substance · aligned review with HTA · therapeutic area: Antineoplastic agents",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -5549,9 +5618,9 @@
      "type": "Submission under review · new active substance · aligned review with HTA · therapeutic area: Drugs used in diabetes",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -6202,9 +6271,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Bile and liver therapy",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -6238,6 +6307,29 @@
      "opinion": null,
      "indication": null,
      "checked": "2026-10-30"
+    }
+   ]
+  },
+  {
+   "id": "linvoseltamab",
+   "inn": "linvoseltamab",
+   "brands": [],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "CA",
+     "regulator": "Health Canada",
+     "status": "Under review",
+     "submitted": "2026-10",
+     "decision": null,
+     "opinion": null,
+     "expected": null,
+     "type": "Submission under review · new active substance · reviewed under NOC with conditions",
+     "indication": null,
+     "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -6513,9 +6605,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Antineoplastic agents",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -6631,9 +6723,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Antineoplastic agents",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -6868,9 +6960,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Vaccines",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -6893,9 +6985,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Vaccines",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -7124,21 +7216,6 @@
    ],
    "records": [
     {
-     "country": "CA",
-     "regulator": "Health Canada",
-     "status": "Under review",
-     "submitted": "2025-12",
-     "type": "Submission under review · new active substance · aligned review with HTA · therapeutic area: Immunosuppressants",
-     "indication": null,
-     "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
-     "confidence": "regulator",
-     "checked": "2026-10-29",
-     "decision": null,
-     "expected": null,
-     "opinion": null
-    },
-    {
      "country": "JP",
      "regulator": "MHLW / PMDA",
      "status": "Approved",
@@ -7212,6 +7289,36 @@
      "sourceName": "SFDA news: registration of Jascayd (nerandomilast)",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "country": "CA",
+     "regulator": "Health Canada",
+     "status": "Approved",
+     "submitted": "2025-12-12",
+     "decision": "2026-10-08",
+     "opinion": null,
+     "expected": null,
+     "type": "Issued Notice of Compliance · new active substance · aligned review with hta · therapeutic area: Immunosuppressants · submission 302973",
+     "indication": null,
+     "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-completed.html",
+     "sourceName": "Health Canada: New drug submissions completed (as of 31 Oct 2026)",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
+    },
+    {
+     "country": "IL",
+     "regulator": "Ministry of Health (Pharmaceutical Division)",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-10",
+     "opinion": null,
+     "expected": null,
+     "type": "Registered in the Israeli Drug Registry (registration no. 183-06-38730-99) · listed in the Ministry's new registrations for October 2026; the Ministry publishes months, not exact dates",
+     "indication": null,
+     "source": "https://www.gov.il/he/departments/dynamiccollectors/new-israeli-drugs",
+     "sourceName": "Israel Ministry of Health: new drugs registered in the Israeli Drug Registry – October 2026",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -7312,9 +7419,9 @@
      "type": "Submission under review · new active substance · priority review · therapeutic area: Antineoplastic agents",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -7397,9 +7504,9 @@
      "type": "Submission under review · biosimilar · aligned review with HTA · therapeutic area: Antineoplastic agents",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -7623,9 +7730,9 @@
      "type": "Submission under review · biosimilar · therapeutic area: Drugs for obstructive airway diseases",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -7733,9 +7840,9 @@
      "type": "Submission under review · new active substance · aligned review with HTA · therapeutic area: Drugs used in diabetes",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -7799,6 +7906,21 @@
      "sourceName": "SFDA news: registration of Foundayo (orforglipron)",
      "confidence": "regulator",
      "checked": "2026-10-30"
+    },
+    {
+     "country": "IL",
+     "regulator": "Ministry of Health (Pharmaceutical Division)",
+     "status": "Approved",
+     "submitted": null,
+     "decision": "2026-11",
+     "opinion": null,
+     "expected": null,
+     "type": "Registered in the Israeli Drug Registry (registration no. 183-47-38779-99) · listed in the Ministry's new registrations for November 2026; the Ministry publishes months, not exact dates",
+     "indication": null,
+     "source": "https://www.gov.il/he/departments/dynamiccollectors/new-israeli-drugs",
+     "sourceName": "Israel Ministry of Health: new drugs registered in the Israeli Drug Registry – November 2026",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
     }
    ]
   },
@@ -7835,9 +7957,9 @@
      "type": "Submission under review · new active substance · aligned review with HTA · therapeutic area: Psychoanaleptics",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -8103,9 +8225,9 @@
      "type": "Submission under review · new active substance · aligned review with HTA · therapeutic area: Antigout preparations",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -8227,9 +8349,9 @@
      "type": "Submission under review · biosimilar · therapeutic area: Antineoplastic agents",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -8242,9 +8364,9 @@
      "type": "Submission under review · biosimilar · aligned review with HTA · therapeutic area: Antineoplastic agents",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -8585,9 +8707,9 @@
      "type": "Submission under review · new active substance · aligned review with HTA · therapeutic area: Immunosuppressants",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -8761,9 +8883,9 @@
      "type": "Submission under review · biosimilar · therapeutic area: Ophthalmologicals",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -8903,9 +9025,9 @@
      "type": "Submission under review · new active substance · third-party data pathway · therapeutic area: Cardiac therapy",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -9535,9 +9657,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Antineoplastic agents",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -9576,9 +9698,9 @@
      "type": "Submission under review · new active substance · aligned review with HTA · therapeutic area: Antineoplastic agent",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -9601,9 +9723,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Antibacterials for systemic use",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -9675,9 +9797,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Vaccines",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -9775,9 +9897,9 @@
      "type": "Submission under review · new active substance · aligned review with HTA · therapeutic area: Other hematological agents",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -9800,9 +9922,9 @@
      "type": "Submission under review · biosimilar · therapeutic area: Immunosuppressants",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -10143,9 +10265,9 @@
      "type": "Submission under review · new active substance · conditional (NOC/c) pathway · aligned review with HTA · therapeutic area: Immunosuppressants",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -10259,9 +10381,9 @@
      "type": "Submission under review · new active substance · aligned review with HTA · therapeutic area: Antineoplastic agents",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -10299,9 +10421,9 @@
      "type": "Submission under review · new active substance · aligned review with HTA · therapeutic area: Drugs used in diabetes",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -10374,9 +10496,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Ectoparasiticides",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -10399,9 +10521,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Immunosuppressants",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -10424,9 +10546,9 @@
      "type": "Submission under review · new active substance · aligned review with HTA · therapeutic area: Analgesics",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -10449,9 +10571,9 @@
      "type": "Submission under review · new active substance · aligned review with HTA · therapeutic area: Antineoplastic agents",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -10896,9 +11018,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Immunosuppressants",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -11065,9 +11187,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Drugs for obstructive airway diseases",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -11130,9 +11252,9 @@
      "type": "Submission under review · biosimilar · aligned review with HTA · therapeutic area: Antineoplastic agents",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -11228,9 +11350,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Other therapeutic products",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -11433,6 +11555,29 @@
    ]
   },
   {
+   "id": "vedolizumab",
+   "inn": "vedolizumab",
+   "brands": [],
+   "sponsors": [],
+   "records": [
+    {
+     "country": "CA",
+     "regulator": "Health Canada",
+     "status": "Under review",
+     "submitted": "2026-10",
+     "decision": null,
+     "opinion": null,
+     "expected": null,
+     "type": "Submission under review · biosimilar · aligned review with HTA",
+     "indication": null,
+     "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
+     "confidence": "regulator",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
    "id": "veligrotug",
    "inn": "veligrotug",
    "brands": [
@@ -11523,9 +11668,9 @@
      "type": "Submission under review · new active substance · therapeutic area: Urologicals",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -11799,9 +11944,9 @@
      "type": "Submission under review · conditional (NOC/c) pathway · therapeutic area: Antineoplastic agents",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -11869,9 +12014,9 @@
      "type": "Submission under review · new active substance · third-party data pathway · therapeutic area: Antiepileptics",
      "indication": null,
      "source": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html",
-     "sourceName": "Health Canada Submissions Under Review (as of 30 Sep 2026)",
+     "sourceName": "Health Canada Submissions Under Review (as of 31 Oct 2026)",
      "confidence": "regulator",
-     "checked": "2026-10-29",
+     "checked": "2026-12-01",
      "decision": null,
      "expected": null,
      "opinion": null
@@ -12812,20 +12957,20 @@
  "coverage": {
   "US": "2026 novel drug approvals (FDA list) and upcoming PDUFA dates.",
   "EU": "All 2026 European Commission authorisations and CHMP positive opinions for new medicines, from EMA's official medicines data (generics and hybrid copies of old substances excluded). Includes the date of the CHMP opinion and of the Commission decision.",
-  "CA": "All submissions under review, with the date each was accepted (to 30 Sep 2026), and every 2026 decision on a new active substance or biosimilar, with acceptance and decision dates.",
+  "CA": "All submissions under review, with the date each was accepted (to 31 Oct 2026), and every 2026 decision on a new active substance or biosimilar, with acceptance and decision dates.",
   "CH": "2026 authorisations of medicines with new active substances.",
   "JP": "2026 approvals of new active ingredients in Japan (MHLW/PMDA), from PMDA's approved-products list (to February 2026) and the KEGG database (all of 2026, to 16 November). Some are drugs approved elsewhere years earlier ('drug lag').",
   "SG": "2026 new drug approvals (NDA-1 and NDA-2). HSA does not list indications.",
   "UK": "2026 MHRA licences (fortnightly PDF lists) for drugs tracked elsewhere in this register, plus selected new active substances. MHRA's lists don't flag new substances, so this isn't a complete list of UK new medicines.",
   "AU": "2026 registrations of new chemical/biological entities and new combinations (to 25 Sep 2026), and applications under evaluation accepted in 2026 (to 21 Sep 2026), with the month accepted. From TGA lists saved by Salish Seven; new-indication applications are shown only for drugs tracked elsewhere.",
   "CN": "2026 approvals in NMPA's innovative drug list (创新药品名录), to 26 Oct 2026, from pages saved by Salish Seven; traditional Chinese medicines are excluded. Translation caveat: NMPA publishes Chinese names only. International (INN) names were matched by Salish Seven using company announcements, news and drug databases; where no international name has been published, the drug is shown with its Chinese name and, if known, its development code. The Chinese name on NMPA's list is authoritative.",
-  "KR": "Every prescription product approved in 2026 that MFDS flags as a new drug (신약), from MFDS's public drug database (to 30 Oct 2026). One entry per active ingredient, using the earliest approval.",
+  "KR": "Every prescription product approved in 2026 that MFDS flags as a new drug (신약), from MFDS's public drug database (to 1 Dec 2026). One entry per active ingredient, using the earliest approval.",
   "TW": "2026 Taiwan FDA drug licences (open data) for drugs tracked elsewhere, plus selected new active substances. Licence dates; not a complete list of Taiwan new medicines.",
   "BR": "2026 ANVISA registrations (open data) for drugs tracked elsewhere, plus selected new active substances. Dates are when the registration process was completed; not a complete list of Brazil new medicines.",
   "IN": "Column added; records will be loaded in the next major update. India's CDSCO publishes a 'List of New Drugs approved' PDF each year (the 2026 list was last updated 12 March 2026). India's 'new drug' category includes drugs that are new to India even if approved elsewhere years earlier, so an Indian date is often not a first-in-world approval.",
-  "IL": "2026 new registrations from the Ministry of Health's monthly lists (February to September 2026), for drugs tracked elsewhere in this register. Generics, biosimilars, new strengths or forms and veterinary products are excluded. The Ministry publishes the month of registration, not the exact date.",
+  "IL": "2026 new registrations from the Ministry of Health's monthly lists (February to November 2026), for drugs tracked elsewhere in this register. Generics, biosimilars, new strengths or forms and veterinary products are excluded. The Ministry publishes the month of registration, not the exact date.",
   "SA": "2026 approvals of innovative medicines announced in SFDA's scientific news, plus matches from SFDA's new drug approvals list. That list was last filled in for February 2026, and it labels drugs as 'new' when they are new to Saudi Arabia, so most of its entries are not new worldwide. News dates are announcement dates.",
-  "NZ": "2026 consents to distribute new medicines published in the NZ Gazette (72 notices to 29 October 2026), for drugs tracked elsewhere in this register. New Zealand's 'new medicine' consents mostly cover generics, biosimilars and new presentations, so only a few are new active substances. Dates are when the consent was signed."
+  "NZ": "2026 consents to distribute new medicines published in the NZ Gazette (77 notices to 26 November 2026), for drugs tracked elsewhere in this register. New Zealand's 'new medicine' consents mostly cover generics, biosimilars and new presentations, so only a few are new active substances. Dates are when the consent was signed."
  },
  "skipped": [
   {
@@ -12867,6 +13012,11 @@
    "country": "TW",
    "inn": "bempedoic acid",
    "reason": "Taiwan first licensed bempedoic acid (Nilemdo) in Nov 2024; 2026 licence is a combination"
+  },
+  {
+   "country": "CA",
+   "inn": "icotrokinra",
+   "reason": "submission 301707 cancelled by sponsor on 5 Oct 2026 (Health Canada completed list)"
   }
  ]
 }
