@@ -1765,14 +1765,14 @@
      "status": "Approved",
      "opinion": "2026-05-21",
      "decision": "2026-07-20",
-     "type": "European Commission marketing authorisation",
+     "type": "European Commission marketing authorisation · application received by EMA 2025-05-29 per EPAR assessment report",
      "indication": "ER+/HER2- ESR1-mutated advanced breast cancer, with a CDK4/6 inhibitor",
      "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/etcamah",
      "sourceName": "EMA medicine page: Etcamah",
      "confidence": "regulator",
-     "submitted": null,
+     "submitted": "2025-05-29",
      "expected": null,
-     "checked": "2026-10-30"
+     "checked": "2026-12-02"
     },
     {
      "country": "UK",
@@ -2555,14 +2555,14 @@
      "status": "Approved",
      "opinion": "2026-10-15",
      "decision": "2026-11-16",
-     "type": "European Commission marketing authorisation · orphan · accelerated assessment",
+     "type": "European Commission marketing authorisation · orphan · accelerated assessment · application received by EMA 2026-07-03 (phased review: first documentation) per EPAR assessment report",
      "indication": "Metastatic pancreatic adenocarcinoma",
      "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/rasonque",
      "sourceName": "EMA medicine page: Rasonque",
      "confidence": "regulator",
-     "submitted": null,
+     "submitted": "2026-07-03",
      "expected": null,
-     "checked": "2026-12-01"
+     "checked": "2026-12-02"
     }
    ]
   },
@@ -3662,14 +3662,14 @@
      "status": "Approved",
      "opinion": "2026-06-23",
      "decision": "2026-09-18",
-     "type": "European Commission marketing authorisation",
+     "type": "European Commission marketing authorisation · application received by EMA 2025-06-27 per EPAR assessment report",
      "indication": "COVID-19 post-exposure prophylaxis",
      "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/zokovea",
      "sourceName": "EMA medicine page: Zokovea",
      "confidence": "regulator",
-     "submitted": null,
+     "submitted": "2025-06-27",
      "expected": null,
-     "checked": "2026-10-30"
+     "checked": "2026-12-02"
     }
    ]
   },
@@ -5018,14 +5018,14 @@
      "status": "Approved",
      "opinion": "2026-07-23",
      "decision": "2026-09-18",
-     "type": "European Commission marketing authorisation",
+     "type": "European Commission marketing authorisation · application received by EMA 2025-09-10 per EPAR assessment report",
      "indication": "Plaque psoriasis (age 12+)",
      "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/icotyde",
      "sourceName": "EMA medicine page: Icotyde",
      "confidence": "regulator",
-     "submitted": null,
+     "submitted": "2025-09-10",
      "expected": null,
-     "checked": "2026-10-30"
+     "checked": "2026-12-02"
     },
     {
      "country": "AU",
@@ -6374,14 +6374,14 @@
      "status": "Approved",
      "opinion": "2026-07-23",
      "decision": "2026-10-22",
-     "type": "European Commission marketing authorisation · orphan",
+     "type": "European Commission marketing authorisation · orphan · application received by EMA 2025-05-19 per EPAR assessment report",
      "indication": "Cholestatic pruritus in primary biliary cholangitis",
      "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/lynavoy",
      "sourceName": "EMA medicine page: Lynavoy",
      "confidence": "regulator",
-     "submitted": null,
+     "submitted": "2025-05-19",
      "expected": null,
-     "checked": "2026-10-30"
+     "checked": "2026-12-02"
     },
     {
      "country": "UK",
