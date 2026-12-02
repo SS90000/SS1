@@ -1,0 +1,11 @@
+OK   8789341 raw/ema-epar/etcamah-epar-public-assessment-report_en.pdf <- https://www.ema.europa.eu/en/documents/assessment-report/etcamah-epar-public-assessment-report_en.pdf
+OK   4702969 raw/ema-epar/rasonque-epar-public-assessment-report_en.pdf <- https://www.ema.europa.eu/en/documents/assessment-report/rasonque-epar-public-assessment-report_en.pdf
+OK   5027699 raw/ema-epar/zokovea-epar-public-assessment-report_en.pdf <- https://www.ema.europa.eu/en/documents/assessment-report/zokovea-epar-public-assessment-report_en.pdf
+OK   6053365 raw/ema-epar/icotyde-epar-public-assessment-report_en.pdf <- https://www.ema.europa.eu/en/documents/assessment-report/icotyde-epar-public-assessment-report_en.pdf
+OK   5223118 raw/ema-epar/lynavoy-epar-public-assessment-report_en.pdf <- https://www.ema.europa.eu/en/documents/assessment-report/lynavoy-epar-public-assessment-report_en.pdf
+FAIL https://www.ema.europa.eu/en/documents/assessment-report/baxfendy-epar-public-assessment-report_en.pdf: HTTP Error 404: Not Found
+FAIL https://www.ema.europa.eu/en/documents/assessment-report/klygefa-epar-public-assessment-report_en.pdf: HTTP Error 404: Not Found
+FAIL https://www.ema.europa.eu/en/documents/assessment-report/onswik-epar-public-assessment-report_en.pdf: HTTP Error 404: Not Found
+FAIL https://www.ema.europa.eu/en/documents/assessment-report/yuviwel-epar-public-assessment-report_en.pdf: HTTP Error 404: Not Found
+FAIL https://www.ema.europa.eu/en/documents/assessment-report/foundayo-epar-public-assessment-report_en.pdf: HTTP Error 404: Not Found
+FAIL https://www.ema.europa.eu/en/documents/assessment-report/lifyorli-epar-public-assessment-report_en.pdf: HTTP Error 404: Not Found
